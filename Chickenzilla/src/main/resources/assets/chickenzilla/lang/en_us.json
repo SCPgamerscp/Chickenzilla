@@ -1,0 +1,18 @@
+{
+  "entity.chickenzilla.chickenzilla": "Chickenzilla",
+  "entity.chickenzilla.mini_chickenzilla": "Mini Chickenzilla",
+  "entity.chickenzilla.volley": "Chickenzilla volley",
+  "item.chickenzilla.enchanted_chicken": "Enchanted Cooked Chicken",
+  "item.chickenzilla.chickenzilla_spawn_egg": "Chickenzilla Spawn Egg",
+  "alert.chickenzilla.energy": "High energy detected inside",
+  "alert.chickenzilla.guard": "Face the beam and block  %s s",
+  "message.chickenzilla.no_space": "No room for Chickenzilla. Try again in an open area.",
+  "death.attack.chickenzilla.heat_ray": "%1$s was incinerated by %2$s",
+  "death.attack.chickenzilla.heat_ray.player": "%1$s was incinerated by %2$s",
+  "subtitles.chickenzilla.alarm": "Heat ray warning",
+  "subtitles.chickenzilla.battle": "Chickenzilla battle music",
+  "subtitles.chickenzilla.beam": "Heat ray blasts",
+  "subtitles.chickenzilla.crow": "Chickenzilla crows",
+  "subtitles.chickenzilla.roar": "Chickenzilla roars",
+  "subtitles.chickenzilla.cutin": "Chickenzilla charges the heat ray"
+}

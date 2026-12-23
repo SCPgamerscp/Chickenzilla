@@ -1,0 +1,56 @@
+{
+  "alarm": {
+    "subtitle": "subtitles.chickenzilla.alarm",
+    "sounds": [
+      {
+        "name": "chickenzilla:alarm",
+        "stream": false
+      }
+    ]
+  },
+  "battle": {
+    "subtitle": "subtitles.chickenzilla.battle",
+    "sounds": [
+      {
+        "name": "chickenzilla:battle",
+        "stream": true
+      }
+    ]
+  },
+  "beam": {
+    "subtitle": "subtitles.chickenzilla.beam",
+    "sounds": [
+      {
+        "name": "chickenzilla:beam",
+        "stream": true
+      }
+    ]
+  },
+  "crow": {
+    "subtitle": "subtitles.chickenzilla.crow",
+    "sounds": [
+      {
+        "name": "chickenzilla:crow",
+        "stream": false
+      }
+    ]
+  },
+  "roar": {
+    "subtitle": "subtitles.chickenzilla.roar",
+    "sounds": [
+      {
+        "name": "chickenzilla:roar",
+        "stream": false
+      }
+    ]
+  },
+  "cutin": {
+    "subtitle": "subtitles.chickenzilla.cutin",
+    "sounds": [
+      {
+        "name": "chickenzilla:cutin",
+        "stream": false
+      }
+    ]
+  }
+}

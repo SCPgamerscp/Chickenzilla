@@ -1,0 +1,18 @@
+{
+  "entity.chickenzilla.chickenzilla": "チキンジラ",
+  "entity.chickenzilla.mini_chickenzilla": "ミニチキンジラ",
+  "entity.chickenzilla.volley": "チキンジラの弾幕",
+  "item.chickenzilla.enchanted_chicken": "エンチャントされた焼き鳥",
+  "item.chickenzilla.chickenzilla_spawn_egg": "チキンジラのスポーンエッグ",
+  "alert.chickenzilla.energy": "内部から高エネルギー反応",
+  "alert.chickenzilla.guard": "盾を熱線に向けろ  %s 秒",
+  "message.chickenzilla.no_space": "召喚できる広さが足りない。開けた場所でもう一度試そう",
+  "death.attack.chickenzilla.heat_ray": "%1$s は %2$s の熱線で焼き尽くされた",
+  "death.attack.chickenzilla.heat_ray.player": "%1$s は %2$s の熱線で焼き尽くされた",
+  "subtitles.chickenzilla.alarm": "熱線の警報が鳴る",
+  "subtitles.chickenzilla.battle": "チキンジラとの戦闘曲",
+  "subtitles.chickenzilla.beam": "極太熱線が轟く",
+  "subtitles.chickenzilla.crow": "チキンジラが朝を告げる",
+  "subtitles.chickenzilla.roar": "チキンジラが咆哮する",
+  "subtitles.chickenzilla.cutin": "チキンジラが熱線のエネルギーを溜める"
+}
